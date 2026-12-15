@@ -8,7 +8,7 @@
 
 It covers the standard model hierarchy, from the well-mixed cell up to multicomponent counter-current hollow-fibre modules with permeate sweep and bore- and shell-side pressure drop, recycle cascades, energy and indicative cost, and an optimiser that chooses stage cuts and pressures for a product target. Every model is checked against published industrial and academic results (see [Validation](#validation)), and you can check it against your own data in a few lines. Twelve Jupyter notebooks explain the engineering with interactive sliders, and each opens in Google Colab with one click, so the toolkit works as both a design aid and a teaching resource.
 
-The intended reader is a chemical or process engineer. You should be comfortable with mass balances, flash-type stage calculations and compressor duty. You do not need to be a membrane specialist.
+The intended reader is a chemical or process engineer. You should be comfortable with mass balances, flash-type stage calculations and compressor duty. You do not need to be a membrane specialist!
 
 ---
 
